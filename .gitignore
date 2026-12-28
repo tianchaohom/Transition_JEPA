@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+checkpoints/
+logs/
+results/
+data_cache/
+dataset/
+*.csv
+*.npy
+*.npz
+*.pt
+*.pth
