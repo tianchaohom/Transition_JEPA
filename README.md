@@ -15,7 +15,7 @@ Window and horizon defaults are both 100 with patch length 20 (5 patches). The s
 
 ### 3. Training and evaluation
 
-Run the full protocol (five datasets, seeds 2021--2023):
+Run the full protocol:
 
 ```bash
 bash ./scripts/run_all_anomaly_datasets.sh
