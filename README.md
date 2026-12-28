@@ -21,11 +21,4 @@ Run the full protocol (five datasets, seeds 2021--2023):
 bash ./scripts/run_all_anomaly_datasets.sh
 ```
 
-Run a single dataset or evaluate saved readout checkpoints:
 
-```bash
-python run.py --data PSM --root_path ./dataset --seed 2021 --itr 3
-python run.py --data PSM --root_path ./dataset --seed 2021 --itr 3 --is_training 0
-```
-
-Trained backbone and readout weights are stored in `./checkpoints/`, metrics in `./results/Trasition_JEPA/`, and logs and CSV summaries in `./logs/`.
