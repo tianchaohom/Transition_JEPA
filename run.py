@@ -8,7 +8,7 @@ from exp.exp_main import Exp_Main
 def parse_args():
     parser = argparse.ArgumentParser(description='Transition-JEPA anomaly prediction')
     parser.add_argument('--is_training', type=int, default=1)
-    parser.add_argument('--model', type=str, default='Trasition_JEPA')
+    parser.add_argument('--model', type=str, default='Transition_JEPA')
     parser.add_argument('--data', type=str, default='PSM', choices=['PSM', 'MSL', 'SMAP', 'SMD', 'SWaT'])
     parser.add_argument('--root_path', type=str, default='./dataset')
     parser.add_argument('--cache_dir', type=str, default='./data_cache')

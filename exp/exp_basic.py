@@ -1,5 +1,5 @@
 import torch
-from models.Trasition_JEPA import Model
+from models.Transition_JEPA import Model
 
 class Exp_Basic(object):
 

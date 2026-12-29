@@ -14,7 +14,7 @@ declare -A ENC_IN=(
     [SWaT]=51
 )
 
-MODEL_NAME="Trasition_JEPA"
+MODEL_NAME="Transition_JEPA"
 RUN_ID="$(date +"%Y%m%d_%H%M%S")"
 LOG_DIR="${PROJECT_ROOT}/logs/${MODEL_NAME}/${RUN_ID}"
 mkdir -p "${LOG_DIR}"
